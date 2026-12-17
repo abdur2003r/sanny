@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Sanny – Digital Solutions Specialist</title>
+<meta name="claude:search" content="Personal portfolio website prototype for Sanny, a digital solutions specialist covering digital marketing, graphic design and WordPress development. Visitors browse services, filter demonstration projects, open case studies and contact Sanny. Dark and light themes with an English and Bangla switcher; looks like a premium creative-agency portfolio.">
+<meta name="description" content="Sanny is a Digital Solutions Specialist combining design, marketing and WordPress development to help businesses grow online.">
+<meta property="og:title" content="Sanny – Digital Solutions Specialist">
+<meta property="og:description" content="Design, marketing and web development for businesses that want to grow online.">
+<meta property="og:type" content="website">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;700;800&family=Hind+Siliguri:wght@400;500;700&display=swap">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"Person","name":"Sanny","jobTitle":"Digital Solutions Specialist"}</script>
+<link rel="stylesheet" href="assets/style.css">
+</head>
+<body>
+<header><div class="wrap bar">
+<a class="logo" href="#home">SANNY</a>
+<nav id="nav" aria-label="Main"><ul>
+<li><a href="#home" data-i18n="n1"></a></li><li><a href="#about" data-i18n="n2"></a></li><li><a href="#services" data-i18n="n3"></a></li><li><a href="#skills" data-i18n="n4"></a></li><li><a href="#work" data-i18n="n5"></a></li><li><a href="#blog" data-i18n="n6"></a></li><li><a href="#contact" data-i18n="n7"></a></li></ul></nav>
+<button class="ib" id="lang" aria-label="Switch language">বাংলা</button>
+<button class="ib" id="theme" aria-label="Toggle dark and light mode">◐</button>
+<a class="btn sm hide-m" href="#contact" data-i18n="cta"></a>
+<button class="ib" id="menu" aria-expanded="false" aria-controls="nav" data-i18n="menu"></button>
+</div></header>
+
+<main>
+<section id="home" class="wrap hero">
+<div>
+<h1 data-i18n="h1"></h1>
+<p class="lead" data-i18n="hp"></p>
+<div class="row"><a class="btn" href="#work" data-i18n="hc1"></a><a class="btn alt" href="#contact" data-i18n="hc2"></a></div>
+</div>
+<svg class="venn" viewBox="0 0 360 340" role="img" aria-label="Marketing, design and development overlapping">
+<circle cx="180" cy="115" r="100" style="fill:var(--ac);stroke:var(--ac)"/><circle cx="120" cy="215" r="100" style="fill:var(--ac2);stroke:var(--ac2)"/><circle cx="240" cy="215" r="100" style="fill:var(--mu);stroke:var(--mu)"/>
+<text x="180" y="75" data-i18n="v1"></text><text x="85" y="240" data-i18n="v2"></text><text x="275" y="240" data-i18n="v3"></text><text x="180" y="185" style="font-size:18px">Sanny</text>
+</svg>
+</section>
+
+<section id="about" class="alt-bg"><div class="wrap about">
+<div><h2 data-i18n="at"></h2><p class="lead" data-i18n="ap"></p><div class="row"><a class="btn" id="cv" href="#cv-placeholder" data-i18n="cv"></a></div><p class="note" id="cvn" role="status"></p></div>
+<dl><dt data-i18n="a1t"></dt><dd data-i18n="a1"></dd><dt data-i18n="a2t"></dt><dd data-i18n="a2"></dd><dt data-i18n="a3t"></dt><dd data-i18n="a3"></dd></dl>
+</div></section>
+
+<section id="services"><div class="wrap"><h2 data-i18n="st"></h2><p class="sub" data-i18n="ss"></p><div class="grid" id="svc"></div></div></section>
+
+<section id="skills" class="alt-bg"><div class="wrap"><h2 data-i18n="kt"></h2><p class="sub" data-i18n="ks"></p><div class="tools" id="tools"></div></div></section>
+
+<section id="work"><div class="wrap"><h2 data-i18n="wt"></h2><p class="sub" data-i18n="ws"></p>
+<div class="filters" id="filters" role="group" aria-label="Filter projects"></div>
+<div class="grid" id="proj"></div><p class="note" data-i18n="demo"></p></div></section>
+
+<section id="process" class="alt-bg"><div class="wrap"><h2 data-i18n="pt"></h2><ol class="steps" id="steps" style="margin-top:40px"></ol></div></section>
+
+<section id="testimonials" hidden><div class="wrap"><h2 data-i18n="tt"></h2><div class="grid" id="tests"></div></div></section>
+
+<section id="blog"><div class="wrap"><h2 data-i18n="bt"></h2><p class="sub" data-i18n="bs"></p><div class="grid" id="posts"></div></div></section>
+
+<section id="contact" class="alt-bg"><div class="wrap contact">
+<div><h2 data-i18n="ct"></h2>
+<form id="form" novalidate>
+<label for="n" data-i18n="fn"></label><input id="n" name="name" autocomplete="name" required><div class="err" id="e-n"></div>
+<label for="e" data-i18n="fe"></label><input id="e" name="email" type="email" autocomplete="email" required><div class="err" id="e-e"></div>
+<label for="s" data-i18n="fs"></label><input id="s" name="subject" required><div class="err" id="e-s"></div>
+<label for="m" data-i18n="fm"></label><textarea id="m" name="message" rows="5" required></textarea><div class="err" id="e-m"></div>
+<div class="hp" aria-hidden="true"><label>Website<input name="website" tabindex="-1" autocomplete="off"></label></div>
+<button class="btn" type="submit" data-i18n="send"></button>
+<p class="note" id="fs-note" role="status"></p>
+</form></div>
+<div><a class="btn alt" href="https://wa.me/8801XXXXXXXXX" data-i18n="wa"></a>
+<ul class="links"><li>Email: <a href="mailto:hello@example.com">hello@example.com</a></li><li><a href="#">LinkedIn</a></li><li><a href="#">Facebook</a></li><li><a href="#">Behance</a></li><li><a href="#">GitHub</a></li></ul></div>
+</div></section>
+</main>
+
+<footer><div class="wrap fg">
+<div><b class="logo">SANNY</b><p class="note" data-i18n="fb"></p></div>
+<div><b data-i18n="fq"></b><ul><li><a href="#about" data-i18n="n2"></a></li><li><a href="#work" data-i18n="n5"></a></li><li><a href="#blog" data-i18n="n6"></a></li><li><a href="#contact" data-i18n="n7"></a></li></ul></div>
+<div><b data-i18n="st"></b><ul id="fsv"></ul></div>
+<div><p class="note">© <span id="yr"></span> Sanny. <span data-i18n="rights"></span></p></div>
+</div></footer>
+<button id="top" aria-label="Back to top">↑</button>
+
+<dialog id="cs"><button class="ib" id="cx" style="float:right" aria-label="Close">✕</button><div id="csb"></div></dialog>
+
+<script src="assets/script.js"></script>
+</body>
+</html>
